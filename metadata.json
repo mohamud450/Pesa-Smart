@@ -1,0 +1,6 @@
+{
+  "name": "Pesa Smart – Kenyan Business Calculator",
+  "description": "Offline-first Kenyan small business financial calculator for VAT, Profit & Margin, Mark-up, M-Pesa fees, cash change, and daily business history in English and Kiswahili.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

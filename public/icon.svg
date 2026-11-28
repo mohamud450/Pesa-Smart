@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#084C29"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="#0F7A43"/>
+  <rect x="116" y="96" width="280" height="320" rx="36" fill="#FFFFFF"/>
+  <rect x="148" y="132" width="216" height="72" rx="16" fill="#E6F4EC"/>
+  <text x="256" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="36" fill="#084C29">KES</text>
+  <circle cx="176" cy="252" r="22" fill="#0F7A43"/>
+  <circle cx="256" cy="252" r="22" fill="#0F7A43"/>
+  <circle cx="336" cy="252" r="22" fill="#0F7A43"/>
+  <circle cx="176" cy="316" r="22" fill="#0F7A43"/>
+  <circle cx="256" cy="316" r="22" fill="#0F7A43"/>
+  <rect x="314" y="294" width="44" height="108" rx="22" fill="#084C29"/>
+  <circle cx="176" cy="380" r="22" fill="#0F7A43"/>
+  <circle cx="256" cy="380" r="22" fill="#0F7A43"/>
+</svg>
